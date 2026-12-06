@@ -8,6 +8,7 @@
 
 | Дата | Что нового |
 |---|---|
+| 06.12.2026 | [«Дурак» в Хинкале и голос за столом](posts/2026-12-06-durak-i-golos.md) |
 | 06.12.2026 | [DagStreet в App Store](posts/2026-12-06-app-store.md) |
 | 04.12.2026 | [DagStreet на Android](posts/2026-12-04-android.md) |
 | 04.12.2026 | [Личные сообщения — без задержек](posts/2026-12-04-lichnye-soobshchenia.md) |
